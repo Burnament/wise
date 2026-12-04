@@ -1,0 +1,1107 @@
+{
+  "schema_version": "1.0.0",
+  "model_id": "wise",
+  "retrieved_at": "2026-12-04T18:24:07.840514+00:00",
+  "scope": "One hop backward and forward from the explicitly listed seed works. No recursive expansion or claim of all model literature.",
+  "sources": {
+    "OpenAlex": "https://docs.openalex.org/",
+    "Crossref": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+  },
+  "rights": "OpenAlex metadata: CC0. Crossref bibliographic metadata: generally reusable; individual deposited reference strings may have third-party terms. No abstracts, article full text or model data downloaded.",
+  "limitations": [
+    "Index coverage and reference resolution are incomplete, particularly non-DOI reports and manuals.",
+    "Citation edges are index assertions, not evidence of model use, endorsement or validation.",
+    "Crossref deposited references supplement OpenAlex and are not all resolved to graph nodes.",
+    "Snapshot counts may differ from live provider counts; paper-level metadata is not manually verified."
+  ],
+  "seeds": [
+    {
+      "requested": "https://doi.org/10.1071/WF26072",
+      "id": "https://openalex.org/W7196923007",
+      "openalex_reference_count": 32,
+      "openalex_cited_by_count": 0,
+      "citing_query_count": 0,
+      "citing_records_captured": 0
+    }
+  ],
+  "works": [
+    {
+      "id": "https://openalex.org/W1575431987",
+      "doi": "https://doi.org/10.2172/505313",
+      "title": "A transport model for prediction of wildfire behavior",
+      "publication_year": 1997,
+      "type": "report",
+      "authors": [
+        "R Linn"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1594957066",
+      "doi": null,
+      "title": "Parametric correspondence and chamfer matching: two new techniques for image matching",
+      "publication_year": 1977,
+      "type": "conference-paper",
+      "authors": [
+        "Harry G. Barrow",
+        "Jay Martin Tenenbaum",
+        "Robert C. Bolles",
+        "H. C. Wolf"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1975910192",
+      "doi": "https://doi.org/10.1073/pnas.1409316111",
+      "title": "Resistance of the boreal forest to high burn rates",
+      "publication_year": 2014,
+      "type": "article",
+      "authors": [
+        "Jessie Héon",
+        "Dominique Arseneault",
+        "Marc‐André Parisien"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1987869189",
+      "doi": "https://doi.org/10.2307/1932409",
+      "title": "Measures of the Amount of Ecologic Association Between Species",
+      "publication_year": 1945,
+      "type": "article",
+      "authors": [
+        "Lee Raymond Dice"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2031489346",
+      "doi": "https://doi.org/10.1007/s11263-009-0275-4",
+      "title": "The Pascal Visual Object Classes (VOC) Challenge",
+      "publication_year": 2009,
+      "type": "article",
+      "authors": [
+        "Mark Everingham",
+        "Luc Van Gool",
+        "Christopher K. I. Williams",
+        "John Michael Winn",
+        "Andrew Zisserman"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2093202967",
+      "doi": "https://doi.org/10.1007/bf01040425",
+      "title": "Validating fire models",
+      "publication_year": 1987,
+      "type": "editorial",
+      "authors": [
+        "John M. Watts"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2094466200",
+      "doi": "https://doi.org/10.1029/98jd01644",
+      "title": "Potential global fire monitoring from EOS‐MODIS",
+      "publication_year": 1998,
+      "type": "article",
+      "authors": [
+        "Yoram J. Kaufman",
+        "Christopher O. Justice",
+        "Luke P. Flynn",
+        "Jackie D. Kendall",
+        "E. M. Prins",
+        "Louis Giglio",
+        "Darold E. Ward",
+        "W. Paul Menzel",
+        "Alberto W. Setzer"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2145454753",
+      "doi": "https://doi.org/10.5194/nhess-14-3077-2014",
+      "title": "Evaluation of forest fire models on a large observation database",
+      "publication_year": 2014,
+      "type": "article",
+      "authors": [
+        "Jean‐Baptiste Filippi",
+        "Vivien Mallet",
+        "Bahaa Nader"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2149903536",
+      "doi": "https://doi.org/10.1071/wf06078",
+      "title": "Coupled influences of topography and wind on wildland fire behaviour",
+      "publication_year": 2007,
+      "type": "article",
+      "authors": [
+        "Rodman Linn",
+        "J. Winterkamp",
+        "Carleton B. Edminster",
+        "Jonah J. Colman",
+        "William S. Smith"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2150219928",
+      "doi": "https://doi.org/10.1139/cjfr-2013-0401",
+      "title": "Mapping attributes of Canada’s forests at moderate resolution through k NN and MODIS imagery",
+      "publication_year": 2014,
+      "type": "article",
+      "authors": [
+        "André Beaudoin",
+        "Pierre Y. Bernier",
+        "Luc Guindon",
+        "Philippe Villemaire",
+        "X J Guo",
+        "Graham Stinson",
+        "Thomas Bergeron",
+        "Steen Magnussen",
+        "Ronald J. Hall"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2151036870",
+      "doi": "https://doi.org/10.1016/s0034-4257(02)00076-7",
+      "title": "The MODIS fire products",
+      "publication_year": 2002,
+      "type": "article",
+      "authors": [
+        "C. O. Justice",
+        "Louis Giglio",
+        "Stefania Korontzi",
+        "J Owens",
+        "Jeffrey T. Morisette",
+        "David P. Roy",
+        "Jacques Descloitres",
+        "Samuel Alleaume",
+        "F. Petitcolin",
+        "Yoram J. Kaufman"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2576979798",
+      "doi": "https://doi.org/10.1016/j.rse.2016.12.023",
+      "title": "Evaluating fire growth simulations using satellite active fire data",
+      "publication_year": 2017,
+      "type": "article",
+      "authors": [
+        "Ana C. L. Sá",
+        "Akli Benali",
+        "Paulo M. Fernandes",
+        "Renata M.S. Pinto",
+        "Ricardo Machado Trigo",
+        "Michele Salis",
+        "Ana Russo",
+        "Sónia Jerez",
+        "Pedro M. M. Soares",
+        "Wilfrid Schroeder",
+        "José M. C. Pereira"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2796459345",
+      "doi": "https://doi.org/10.3390/f9040189",
+      "title": "Conditional Performance Evaluation: Using Wildfire Observations for Systematic Fire Simulator Development",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Thomas J. Duff",
+        "Jane G. Cawson",
+        "Brett A. Cirulis",
+        "Petter Nyman",
+        "Gary Sheridan",
+        "Kevin G. Tolhurst"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2900842202",
+      "doi": "https://doi.org/10.1139/cjfr-2018-0293",
+      "title": "Fire-regime changes in Canada over the last half century",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Chelene C. Hanes",
+        "Xianli Wang",
+        "Piyush Jain",
+        "Marc‐André Parisien",
+        "John M. Little",
+        "Mike Flannigan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2901274995",
+      "doi": "https://doi.org/10.1016/j.jenvman.2018.10.115",
+      "title": "Assessing and reinitializing wildland fire simulations through satellite active fire data",
+      "publication_year": 2018,
+      "type": "article",
+      "authors": [
+        "Adrián Cardíl",
+        "Santiago Monedero",
+        "Joaquín Ramirez",
+        "Carlos Alberto Silva"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2984594085",
+      "doi": "https://doi.org/10.1016/j.pdisas.2019.100045",
+      "title": "Wildfire management in Canada: Review, challenges and opportunities",
+      "publication_year": 2019,
+      "type": "article",
+      "authors": [
+        "Cordy Tymstra",
+        "B. J. Stocks",
+        "Xinli Cai",
+        "Mike Flannigan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3007804162",
+      "doi": "https://doi.org/10.5194/essd-12-1823-2020",
+      "title": "A high-resolution reanalysis of global fire weather from 1979 to 2018 – overwintering the Drought Code",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Megan McElhinny",
+        "Justin Beckers",
+        "Chelene C. Hanes",
+        "Mike Flannigan",
+        "Piyush Jain"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3023845229",
+      "doi": "https://doi.org/10.1038/s41467-020-15961-y",
+      "title": "Fire deficit increases wildfire risk for many communities in the Canadian boreal forest",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Marc‐André Parisien",
+        "Quinn E. Barber",
+        "Kelvin G. Hirsch",
+        "Chris Stockdale",
+        "Sandy Erni",
+        "Xianli Wang",
+        "Dominique Arseneault",
+        "Sean A. Parks"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3038665773",
+      "doi": "https://doi.org/10.1088/1748-9326/aba101",
+      "title": "Projected changes in fire size from daily spread potential in Canada over the 21st century",
+      "publication_year": 2020,
+      "type": "article",
+      "authors": [
+        "Xianli Wang",
+        "Kala Studens",
+        "Marc‐André Parisien",
+        "Steve W. Taylor",
+        "Jean‐Noël Candau",
+        "Yan Boulanger",
+        "Mike Flannigan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3136179920",
+      "doi": "https://doi.org/10.5194/essd-13-4349-2021",
+      "title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Joaquín Muñoz‐Sabater",
+        "Emanuel Dutra",
+        "Anna Agustí‐Panareda",
+        "Clément Albergel",
+        "Gabriele Arduini",
+        "Gianpaolo Balsamo",
+        "Souhail Boussetta",
+        "Margarita Choulga",
+        "Shaun Harrigan",
+        "Hans Hersbach",
+        "Brecht Martens",
+        "Diego G. Miralles",
+        "María Piles",
+        "Nemesio Jose Rodríguez-Fernández",
+        "Ervin Zsótér",
+        "Carlo Buontempo",
+        "Jean‐Noël Thépaut"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3181354841",
+      "doi": "https://doi.org/10.1016/j.envsoft.2021.105127",
+      "title": "Derivation of a Bayesian fire spread model using large-scale wildfire observations",
+      "publication_year": 2021,
+      "type": "article",
+      "authors": [
+        "Michael Anthony Storey",
+        "Michael Bedward",
+        "Owen Francis Price",
+        "Ross A. Bradstock",
+        "Jason John Sharples"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4254518604",
+      "doi": "https://doi.org/10.5558/tfc65450-6",
+      "title": "The Canadian Forest Fire Danger Rating System: An Overview",
+      "publication_year": 1989,
+      "type": "article",
+      "authors": [
+        "B. J. Stocks",
+        "Tim J. Lynham",
+        "B. D. Lawson",
+        "Martin E. Alexander",
+        "C. E. Van Wagner",
+        "Robert S. McAlpine",
+        "D. E. Dubé"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4283592246",
+      "doi": "https://doi.org/10.3390/rs14133050",
+      "title": "Extending the National Burned Area Composite Time Series of Wildfires in Canada",
+      "publication_year": 2022,
+      "type": "article",
+      "authors": [
+        "Rob S. Skakun",
+        "Guillermo Castilla",
+        "Juha M. Metsaranta",
+        "Ellen Whitman",
+        "Sebastien Rodrigue",
+        "John M. Little",
+        "Kathleen Groenewegen",
+        "Matthew Coyle"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4383562556",
+      "doi": "https://doi.org/10.1071/wf22128",
+      "title": "Performance of operational fire spread models in California",
+      "publication_year": 2023,
+      "type": "article",
+      "authors": [
+        "Adrián Cardíl",
+        "Santiago Monedero",
+        "Phillip Selegue",
+        "Miguel Ángel Navarrete",
+        "Sergio de‐Miguel",
+        "Scott Purdy",
+        "Geoff Marshall",
+        "Tim Chavez",
+        "Kristen Allison",
+        "Raúl Quilez",
+        "Macarena Ortega",
+        "Carlos Alberto Silva",
+        "Joaquín Ramirez"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4392986971",
+      "doi": "https://doi.org/10.3390/f15030563",
+      "title": "Comparison of Different Models to Simulate Forest Fire Spread: A Case Study",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Jibin Ning",
+        "Hui Liu",
+        "Wennan Yu",
+        "Jifeng Deng",
+        "Long Sun",
+        "Guang Yang",
+        "Mingyu Wang",
+        "Hongzhou Yu"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4394728647",
+      "doi": "https://doi.org/10.1071/wf23028",
+      "title": "An evaluation of wildland fire simulators used operationally in Australia",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Paul Fox‐Hughes",
+        "C. Bridge",
+        "Nathan Faggian",
+        "C. Jolly",
+        "Stuart Matthews",
+        "Elizabeth E. Ebert",
+        "H. Jacobs",
+        "Barbara G. Brown",
+        "John Bally"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4400535776",
+      "doi": "https://doi.org/10.1038/s41597-024-03436-4",
+      "title": "The Canadian Fire Spread Dataset",
+      "publication_year": 2024,
+      "type": "data-paper",
+      "authors": [
+        "Quinn E. Barber",
+        "Piyush Jain",
+        "Ellen Whitman",
+        "Dan K. Thompson",
+        "Luc Guindon",
+        "Sean A. Parks",
+        "Xianli Wang",
+        "Matthew G. Hethcoat",
+        "Marc‐André Parisien"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4401728510",
+      "doi": "https://doi.org/10.1038/s41467-024-51154-7",
+      "title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Piyush Jain",
+        "Quinn E. Barber",
+        "Stephen William Taylor",
+        "Ellen Whitman",
+        "Dante Castellanos‐Acuña",
+        "Yan Boulanger",
+        "Raphaël D. Chavardès",
+        "Jack Chen",
+        "Peter Englefield",
+        "Mike Flannigan",
+        "Martin P. Girardin",
+        "Chelene C. Hanes",
+        "John M. Little",
+        "Kimberly Morrison",
+        "Rob S. Skakun",
+        "Dan K. Thompson",
+        "Xianli Wang",
+        "Marc‐André Parisien"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4405415178",
+      "doi": "https://doi.org/10.1071/wf24138",
+      "title": "Mapping wildfires in Canada with Landsat MSS to extend the National Burned Area Composite (NBAC) time series back to 1972",
+      "publication_year": 2024,
+      "type": "article",
+      "authors": [
+        "Rob S. Skakun",
+        "Guillermo Castilla",
+        "Piyush Jain"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4412483720",
+      "doi": "https://doi.org/10.4095/st000042",
+      "title": "Canadian Space Agency WildFireSat - Mission Requirements Document",
+      "publication_year": 2025,
+      "type": "report",
+      "authors": [
+        "Johnston, J. M.",
+        "Dufour, D."
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4414944720",
+      "doi": "https://doi.org/10.1139/cjfr-2025-0209",
+      "title": "Fire regime changes in Canada: an update",
+      "publication_year": 2025,
+      "type": "article",
+      "authors": [
+        "Chelene C. Hanes",
+        "Piyush Jain",
+        "Weiwei Wang",
+        "Xianli Wang",
+        "Marc‐André Parisien",
+        "John M. Little",
+        "Mike Flannigan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7154751481",
+      "doi": "https://doi.org/10.1126/sciadv.aed0725",
+      "title": "A weakened diurnal weather constraint leads to longer burning hours in North America",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "Kaiwei Luo",
+        "Xianli Wang",
+        "Dante Castellanos‐Acuña",
+        "Mike Flannigan"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7196923007",
+      "doi": "https://doi.org/10.1071/wf26072",
+      "title": "Assessment of fire spread predictions from the Wildfire Intelligence and Simulation Engine (W.I.S.E.) using a large set of satellite-derived wildfire perimeters",
+      "publication_year": 2026,
+      "type": "article",
+      "authors": [
+        "L. Lee Bennett",
+        "Piyush Jain",
+        "Brett Moore",
+        "Jeff B. Boisvert"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W1575431987"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W1594957066"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W1975910192"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W1987869189"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2031489346"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2093202967"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2094466200"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2145454753"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2149903536"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2150219928"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2151036870"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2576979798"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2796459345"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2900842202"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2901274995"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W2984594085"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W3007804162"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W3023845229"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W3038665773"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W3136179920"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W3181354841"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4254518604"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4283592246"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4383562556"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4392986971"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4394728647"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4400535776"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4401728510"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4405415178"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4412483720"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W4414944720"
+    },
+    {
+      "citing": "https://openalex.org/W7196923007",
+      "cited": "https://openalex.org/W7154751481"
+    }
+  ],
+  "crossref_deposits": [
+    {
+      "seed_id": "https://openalex.org/W7196923007",
+      "doi": "10.1071/wf26072",
+      "status": "retrieved",
+      "reference_count_reported": 54,
+      "references": [
+        {
+          "key": "2026080619261192700_R1"
+        },
+        {
+          "key": "2026080619261192700_R3"
+        },
+        {
+          "key": "2026080619261192700_R2",
+          "unstructured": "Alexander ME (2000) The Mann Gulch Fire and the Canadian Forest Fire Danger Rating System. In ‘The 3rd American Meteorological Society Symposium on fire and forest meteorology’, 9–14 January, Long Beach, CA pp. 97–98"
+        },
+        {
+          "issue": "1",
+          "key": "2026080619261192700_R4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41597-024-03436-4",
+          "article-title": "The Canadian Fire Spread Dataset.",
+          "volume": "11",
+          "author": "Barber",
+          "year": "2024",
+          "journal-title": "Scientific Data"
+        },
+        {
+          "key": "2026080619261192700_R54",
+          "unstructured": "Barrow HG, Tenenbaum JM, Bolles RC, Wolf HC (1977) Parametric correspondence and chamfer matching: two new techniques for image matching. In ‘Proceedings of the 5th International Joint Conference on Artificial Intelligence (II)’, 22–25 August, Cambridge, MA, USA. pp. 659–663. (International Joint Conferences on Artificial Intelligence Organization). Available at https://www.ijcai.org/Proceedings/77-2/Papers/024.pdf"
+        },
+        {
+          "issue": "5",
+          "key": "2026080619261192700_R5",
+          "doi-asserted-by": "publisher",
+          "first-page": "521",
+          "DOI": "10.1139/cjfr-2013-0401",
+          "article-title": "Mapping attributes of Canada’s forests at moderate resolution through k NN and MODIS imagery.",
+          "volume": "44",
+          "author": "Beaudoin",
+          "year": "2014",
+          "journal-title": "Canadian Journal of Forest Research"
+        },
+        {
+          "key": "2026080619261192700_R6"
+        },
+        {
+          "key": "2026080619261192700_R7"
+        },
+        {
+          "key": "2026080619261192700_R8",
+          "doi-asserted-by": "publisher",
+          "first-page": "996",
+          "DOI": "10.1016/j.jenvman.2018.10.115",
+          "article-title": "Assessing and reinitializing wildland fire simulations through satellite active fire data.",
+          "volume": "231",
+          "author": "Cardil",
+          "year": "2019",
+          "journal-title": "Journal of Environmental Management"
+        },
+        {
+          "issue": "11",
+          "key": "2026080619261192700_R9",
+          "doi-asserted-by": "publisher",
+          "first-page": "1492",
+          "DOI": "10.1071/WF22128",
+          "article-title": "Performance of operational fire spread models in California.",
+          "volume": "32",
+          "author": "Cardil",
+          "year": "2023",
+          "journal-title": "International Journal of Wildland Fire"
+        },
+        {
+          "issue": "3",
+          "key": "2026080619261192700_R53",
+          "doi-asserted-by": "publisher",
+          "first-page": "297",
+          "DOI": "10.2307/1932409",
+          "article-title": "Measures of the Amount of Ecologic Association Between Species.",
+          "volume": "26",
+          "author": "Dice",
+          "year": "1945",
+          "journal-title": "Ecology"
+        },
+        {
+          "issue": "4",
+          "key": "2026080619261192700_R10",
+          "doi-asserted-by": "publisher",
+          "first-page": "189",
+          "DOI": "10.3390/f9040189",
+          "article-title": "Conditional Performance Evaluation: Using Wildfire Observations for Systematic Fire Simulator Development.",
+          "volume": "9",
+          "author": "Duff",
+          "year": "2018",
+          "journal-title": "Forests"
+        },
+        {
+          "issue": "2",
+          "key": "2026080619261192700_R11",
+          "doi-asserted-by": "publisher",
+          "first-page": "303",
+          "DOI": "10.1007/s11263-009-0275-4",
+          "article-title": "The Pascal Visual Object Classes (VOC) Challenge.",
+          "volume": "88",
+          "author": "Everingham",
+          "year": "2010",
+          "journal-title": "International Journal of Computer Vision"
+        },
+        {
+          "issue": "11",
+          "key": "2026080619261192700_R12",
+          "doi-asserted-by": "publisher",
+          "first-page": "3077",
+          "DOI": "10.5194/nhess-14-3077-2014",
+          "article-title": "Evaluation of forest fire models on a large observation database.",
+          "volume": "14",
+          "author": "Filippi",
+          "year": "2014",
+          "journal-title": "Natural Hazards and Earth System Sciences"
+        },
+        {
+          "key": "2026080619261192700_R13"
+        },
+        {
+          "key": "2026080619261192700_R14",
+          "unstructured": "Forest Canada Fire Danger Group (1992) Development and Structure of the Canadian Forest Fire Behaviour Prediction System. Information Report ST-X-3, Forestry Canada."
+        },
+        {
+          "key": "2026080619261192700_R15"
+        },
+        {
+          "issue": "4",
+          "key": "2026080619261192700_R16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1071/WF23028",
+          "article-title": "An evaluation of wildland fire simulators used operationally in Australia.",
+          "volume": "33",
+          "author": "Fox-Hughes",
+          "year": "2024",
+          "journal-title": "International Journal of Wildland Fire"
+        },
+        {
+          "key": "2026080619261192700_R17"
+        },
+        {
+          "issue": "3",
+          "key": "2026080619261192700_R19",
+          "doi-asserted-by": "publisher",
+          "first-page": "256",
+          "DOI": "10.1139/cjfr-2018-0293",
+          "article-title": "Fire-regime changes in Canada over the last half century.",
+          "volume": "49",
+          "author": "Hanes",
+          "year": "2019",
+          "journal-title": "Canadian Journal of Forest Research"
+        },
+        {
+          "key": "2026080619261192700_R18",
+          "doi-asserted-by": "publisher",
+          "first-page": "1",
+          "DOI": "10.1139/cjfr-2025-0209",
+          "article-title": "Fire regime changes in Canada: an update.",
+          "volume": "55",
+          "author": "Hanes",
+          "year": "2025",
+          "journal-title": "Canadian Journal of Forest Research"
+        },
+        {
+          "issue": "38",
+          "key": "2026080619261192700_R20",
+          "doi-asserted-by": "publisher",
+          "first-page": "13888",
+          "DOI": "10.1073/pnas.1409316111",
+          "article-title": "Resistance of the boreal forest to high burn rates.",
+          "volume": "111",
+          "author": "Héon",
+          "year": "2014",
+          "journal-title": "Proceedings of the National Academy of Sciences"
+        },
+        {
+          "issue": "1",
+          "key": "2026080619261192700_R21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-024-51154-7",
+          "article-title": "Drivers and Impacts of the Record-Breaking 2023 Wildfire Season in Canada.",
+          "volume": "15",
+          "author": "Jain",
+          "year": "2024",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026080619261192700_R22",
+          "article-title": "Canadian Space Agency WildFireSat - Mission Requirements Document.",
+          "author": "Johnston",
+          "year": "2025",
+          "journal-title": "Natural Resources Canada"
+        },
+        {
+          "issue": "1–2",
+          "key": "2026080619261192700_R23",
+          "doi-asserted-by": "publisher",
+          "first-page": "244",
+          "DOI": "10.1016/S0034-4257(02)00076-7",
+          "article-title": "The MODIS fire products.",
+          "volume": "83",
+          "author": "Justice",
+          "year": "2002",
+          "journal-title": "Remote Sensing of Environment"
+        },
+        {
+          "issue": "D24",
+          "key": "2026080619261192700_R24",
+          "doi-asserted-by": "publisher",
+          "first-page": "32215",
+          "DOI": "10.1029/98JD01644",
+          "article-title": "Potential global fire monitoring from EOS-MODIS.",
+          "volume": "103",
+          "author": "Kaufman",
+          "year": "1998",
+          "journal-title": "Journal of Geophysical Research"
+        },
+        {
+          "key": "2026080619261192700_R25"
+        },
+        {
+          "key": "2026080619261192700_R26"
+        },
+        {
+          "key": "2026080619261192700_R27",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Linn RR (1997) A Transport Model for Prediction of Wildfire Behavior. Thesis, Los Amos National Laboratory, University of California, USA. Available at https://www.osti.gov/servlets/purl/505313",
+          "DOI": "10.2172/505313"
+        },
+        {
+          "issue": "2",
+          "key": "2026080619261192700_R28",
+          "doi-asserted-by": "publisher",
+          "first-page": "183",
+          "DOI": "10.1071/WF06078",
+          "article-title": "Coupled influences of topography and wind on wildland fire behaviour.",
+          "volume": "16",
+          "author": "Linn",
+          "year": "2007",
+          "journal-title": "International Journal of Wildland Fire"
+        },
+        {
+          "key": "2026080619261192700_R29"
+        },
+        {
+          "issue": "16",
+          "key": "2026080619261192700_R30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1126/sciadv.aed0725",
+          "article-title": "A weakened diurnal weather constraint leads to longer burning hours in North America.",
+          "volume": "12",
+          "author": "Luo",
+          "year": "2026",
+          "journal-title": "Science Advances"
+        },
+        {
+          "issue": "3",
+          "key": "2026080619261192700_R31",
+          "doi-asserted-by": "publisher",
+          "first-page": "1823",
+          "DOI": "10.5194/essd-12-1823-2020",
+          "article-title": "A high-resolution reanalysis of global fire weather from 1979 to 2018 – overwintering the Drought Code.",
+          "volume": "12",
+          "author": "McElhinny",
+          "year": "2020",
+          "journal-title": "Earth System Science Data"
+        },
+        {
+          "issue": "9",
+          "key": "2026080619261192700_R32",
+          "doi-asserted-by": "publisher",
+          "first-page": "4349",
+          "DOI": "10.5194/essd-13-4349-2021",
+          "article-title": "ERA5-Land: a state-of-the-art global reanalysis dataset for land applications.",
+          "volume": "13",
+          "author": "Muñoz-Sabater",
+          "year": "2021",
+          "journal-title": "Earth System Science Data"
+        },
+        {
+          "key": "2026080619261192700_R34"
+        },
+        {
+          "key": "2026080619261192700_R35"
+        },
+        {
+          "key": "2026080619261192700_R33"
+        },
+        {
+          "issue": "3",
+          "key": "2026080619261192700_R36",
+          "doi-asserted-by": "publisher",
+          "first-page": "563",
+          "DOI": "10.3390/f15030563",
+          "article-title": "Comparison of Different Models to Simulate Forest Fire Spread: A Case Study.",
+          "volume": "15",
+          "author": "Ning",
+          "year": "2024",
+          "journal-title": "Forests"
+        },
+        {
+          "issue": "1",
+          "key": "2026080619261192700_R37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41467-020-15961-y",
+          "article-title": "Fire deficit increases wildfire risk for many communities in the Canadian boreal forest.",
+          "volume": "11",
+          "author": "Parisien",
+          "year": "2020",
+          "journal-title": "Nature Communications"
+        },
+        {
+          "key": "2026080619261192700_R38"
+        },
+        {
+          "key": "2026080619261192700_R39",
+          "doi-asserted-by": "publisher",
+          "first-page": "302",
+          "DOI": "10.1016/j.rse.2016.12.023",
+          "article-title": "Evaluating fire growth simulations using satellite active fire data.",
+          "volume": "190",
+          "author": "Sá",
+          "year": "2017",
+          "journal-title": "Remote Sensing of Environment"
+        },
+        {
+          "key": "2026080619261192700_R40"
+        },
+        {
+          "key": "2026080619261192700_R41"
+        },
+        {
+          "key": "2026080619261192700_R42"
+        },
+        {
+          "issue": "13",
+          "key": "2026080619261192700_R44",
+          "doi-asserted-by": "publisher",
+          "first-page": "3050",
+          "DOI": "10.3390/rs14133050",
+          "article-title": "Extending the National Burned Area Composite Time Series of Wildfires in Canada.",
+          "volume": "14",
+          "author": "Skakun",
+          "year": "2022",
+          "journal-title": "Remote Sensing"
+        },
+        {
+          "issue": "12",
+          "key": "2026080619261192700_R43",
+          "doi-asserted-by": "publisher",
+          "first-page": "12",
+          "DOI": "10.1071/WF24138",
+          "article-title": "Mapping wildfires in Canada with Landsat MSS to extend the National Burned Area Composite (NBAC) time series back to 1972.",
+          "volume": "33",
+          "author": "Skakun",
+          "year": "2024",
+          "journal-title": "International Journal of Wildland Fire"
+        },
+        {
+          "issue": "6",
+          "key": "2026080619261192700_R45",
+          "doi-asserted-by": "publisher",
+          "first-page": "450",
+          "DOI": "10.5558/tfc65450-6",
+          "article-title": "The Canadian Forest Fire Danger Rating System: An Overview.",
+          "volume": "65",
+          "author": "Stocks",
+          "year": "1989",
+          "journal-title": "The Forestry Chronicle"
+        },
+        {
+          "key": "2026080619261192700_R46",
+          "doi-asserted-by": "publisher",
+          "first-page": "105127",
+          "DOI": "10.1016/j.envsoft.2021.105127",
+          "article-title": "Derivation of a Bayesian fire spread model using large-scale wildfire observations.",
+          "volume": "144",
+          "author": "Storey",
+          "year": "2021",
+          "journal-title": "Environmental Modelling & Software"
+        },
+        {
+          "key": "2026080619261192700_R47"
+        },
+        {
+          "key": "2026080619261192700_R48",
+          "unstructured": "Tymstra C, Bryce RW, Wotton BM, Taylor SW, Armitage OB (2010) Development and structure of Prometheus: the Canadian wildland fire growth simulation model. Information Report NOR-X-417. Natural Resources Canada"
+        },
+        {
+          "key": "2026080619261192700_R49",
+          "doi-asserted-by": "publisher",
+          "first-page": "100045",
+          "DOI": "10.1016/j.pdisas.2019.100045",
+          "article-title": "Wildfire management in Canada: Review, challenges and opportunities.",
+          "volume": "5",
+          "author": "Tymstra",
+          "year": "2020",
+          "journal-title": "Progress in Disaster Science"
+        },
+        {
+          "issue": "10",
+          "key": "2026080619261192700_R50",
+          "doi-asserted-by": "publisher",
+          "first-page": "104048",
+          "DOI": "10.1088/1748-9326/aba101",
+          "article-title": "Projected changes in fire size from daily spread potential in Canada over the 21st century.",
+          "volume": "15",
+          "author": "Wang",
+          "year": "2020",
+          "journal-title": "Environmental Research Letters"
+        },
+        {
+          "issue": "2",
+          "key": "2026080619261192700_R51",
+          "doi-asserted-by": "publisher",
+          "first-page": "93",
+          "DOI": "10.1007/BF01040425",
+          "article-title": "Validating fire models.",
+          "volume": "23",
+          "author": "Watts",
+          "year": "1987",
+          "journal-title": "Fire Technology"
+        },
+        {
+          "key": "2026080619261192700_R52",
+          "unstructured": "Wotton BM, Alexander ME, Taylor SW (2009) Updates and revisions to the 1992 Canadian Forest Fire Behavior Prediction System. Information Report GLC-X-10, Great Lakes Forestry Centre."
+        }
+      ]
+    }
+  ]
+}
