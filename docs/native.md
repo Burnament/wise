@@ -1,6 +1,6 @@
 # Native execution and resource reporting
 
-Current setup: **build-or-platform-setup-needed**. native engine/case not yet configured.
+Current setup: **blocked-platform-emulation**. The public Ubuntu 22.04 package installs with `libgomp1`; under local ARM emulation `wise --sysinfo` reports zero logical cores and the adapted offline demo crashes. A native x86_64 environment is required for the next check. No successful WISE simulation is claimed.
 
 ```sh
 python automation/run_native.py --status
@@ -37,3 +37,7 @@ inputs and source receipts. Keep future FIRED geometry and completed-fire VASE
 properties in evaluation, apart from predictive inputs.
 
 The public/official build needs a compatible platform, native configuration and a small verified case before this entry point can execute it. Readiness stays incomplete; no invented native outputs or parameter counts are supplied.
+
+## Isolated public-package setup
+
+Build `containers/native/Dockerfile`. The package SHA-256 observed during this setup is `73fc9e16b25d17b1034f4fda54f7c8d3e6285e53daaab23be66fb66ac6104382`; this is an observed digest, not a publisher signature. The official demo was staged only in ignored `.local/`; its MQTT configuration was removed and every execution used `--network none`. No broker was contacted. The failed run is retained locally and stays unranked. The package source is AGPL-3.0; see the admin license dossier for unresolved component and deployment review.

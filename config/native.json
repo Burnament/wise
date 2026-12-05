@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "model_id": "wise",
-  "status": "linux-build-in-progress",
+  "status": "blocked-platform-emulation",
   "source_repository": "WISE-Developers/WISE_Application",
-  "engine_commit": null,
-  "scope": "Pinned Ubuntu 22.04 1.0.6-beta.6 release recipe; linux/amd64 emulation must not be compared with native ARM timing",
+  "engine_commit": "9612e2bc29c7c78080d5a30c79894480156ce0cd",
+  "scope": "Public 1.0.6-beta.6 amd64 package installed; CPU topology reports zero cores under local ARM emulation and adapted offline demo segfaults. Native x86_64 replay required.",
   "access": "public source/release or official platform setup",
   "native_case": null,
   "benchmark_ready": false,

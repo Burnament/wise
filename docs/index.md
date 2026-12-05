@@ -17,7 +17,7 @@ Canadian FBP/FWI relationships supply fire behaviour within a spatial growth eng
 
 !!! info "Integration status · shared tools ready"
     This is the Burnament model integration repository, separate from upstream
-    W.I.S.E.. Native simulator execution is not implemented here. The example below
+    W.I.S.E.. Native execution is not verified for this model; see [native setup and access status](native.md). The example below
     uses synthetic polygons and does not measure W.I.S.E. skill.
 
 [Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
